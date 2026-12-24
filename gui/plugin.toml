@@ -1,0 +1,10 @@
+id = "opencode-run-in-terminal"
+name = "Run in Terminal"
+version = "0.1.0"
+contract = "1.23"
+entry = "init.ts"
+description = "Run completed shell code blocks in the session's interactive terminal"
+capabilities = ["terminal"]
+authors = ["Ryan Meador"]
+homepage = "https://github.com/ryanmeador/opencode-run-in-terminal"
+license = "MIT"
